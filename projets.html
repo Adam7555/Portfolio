@@ -6,6 +6,27 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <title>projets</title>
+    <style>
+        .projets-grille {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            padding: 30px;
+        }
+        .carte-projet {
+            border: 2px solid #C2C2C2;
+            border-radius: 12px;
+            padding: 30px;
+            min-height: 320px;
+        }
+        .carte-projet h3 {
+            margin-bottom: 12px;
+        }
+        .titre-projets {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
 </head>
 <body>
  <header>
@@ -49,7 +70,32 @@
 </nav>
     </header>
     
-    <main>Voici mes projets</main>
+    <main>
+        <h2 class="titre-projets">Mes idées de projets pour 2027</h2>
+
+        <section class="projets-grille">
+            <article class="carte-projet">
+                <h3>Jeu web multijoueur</h3>
+                <p>Un petit jeu de quiz en temps réel où plusieurs joueurs s'affrontent
+                    depuis leur pc, pour s'entrainer et améliorer leurs connaissances.</p>
+                
+            </article>
+
+            <article class="carte-projet">
+                <h3>Assistant de révision IA</h3>
+                <p>Une application qui transforme mes cours en fiches et en QCM
+                    automatiquement grâce à l'intelligence artificielle.</p>
+                
+            </article>
+
+            <article class="carte-projet">
+                <h3> Dashboard F1 en direct</h3>
+                <p>Un tableau de bord qui affiche les résultats, classements et
+                    statistiques des Grands Prix de la saison 2027 avec des graphiques.</p>
+
+            </article>
+        </section>
+    </main>
        
 </body>
 </html>
